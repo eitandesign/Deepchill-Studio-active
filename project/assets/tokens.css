@@ -1,0 +1,25 @@
+:root {
+  /* Brand */
+  --dc-navy: #050A28;
+  --dc-navy-deep: #02061A;
+  --dc-red: #FF0100;
+  --dc-pale-blue: #D0E2F6;
+  --dc-pale-blue-soft: #E6EEF8;
+
+  /* Neutrals */
+  --dc-white: #FFFFFF;
+  --dc-gray-25: #F5F6F8;
+  --dc-gray-50: #ECEDF0;
+  --dc-gray-100: #D9DCE2;
+  --dc-gray-200: #B5BAC4;
+  --dc-gray-400: #6A707D;
+  --dc-gray-600: #3A3E47;
+  --dc-ink: #15171C;
+
+  /* Type */
+  --dc-font: "Inter", "Inter Placeholder", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Radii */
+  --dc-radius-sm: 4px;
+  --dc-radius: 8px;
+}
